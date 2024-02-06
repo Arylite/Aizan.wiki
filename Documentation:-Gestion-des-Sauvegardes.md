@@ -29,7 +29,7 @@ Déchiffre les données avec la clé spécifiée.
 Le script peut être utilisé avec les options suivantes :
 
 - `--getsave chemin/vers/le/fichier/id`: Récupère et affiche les données associées au fichier saveID.txt stocké dans le fichier spécifié.
-- `--save chemin/vers/le/fichier/json`: Chiffre et sauvegarde les données du fichier de sauvegarde JSON spécifié dans la base de données.
+- `--save chemin/vers/le/fichier/json`: Chiffre et sauvegarde les données du fichier de sauvegarde JSON spécifié dans la base de données. Il n'y as pas besoins de spécifier le fichier saveID.txt, le script considère que le fichier est dans le même dossier que lui.
 
 ### Exemples d'utilisation
 

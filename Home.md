@@ -1,6 +1,9 @@
 # Bienvenue sur le wiki du jeu Aizan !
 
 ## Pour installer le jeu ( Version de développement)
+### Requis :
+- [Godot Engine](https://godotengine.org/) - Version X.X.X
+- [Git](https://git-scm.com/)
 
 ### 1er Solution ( Git clone )
 `git clone https://github.com/VoxaryAizan/Aizan.git`
